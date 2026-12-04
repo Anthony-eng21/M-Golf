@@ -6,7 +6,8 @@
     "strict": false,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "types": ["vite-plugin-glsl/ext"]
+    "types": ["vite-plugin-glsl/ext"],
+    "noEmit": true
   },
   "include": ["src/**/*", "src/**/*.dts"]
 }
